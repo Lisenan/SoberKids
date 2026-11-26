@@ -2,6 +2,12 @@
   "rule": "Every zero, negative, or empty slot is one punishment. Serve it or it carries.",
 
   "log": [
+{"manager": "Thumpy", "week": 8, "punishment": "Chug a Beer", "status": "done", "date": "2026-11-26", "count": 1},
+{"manager": "Thumpy", "week": 9, "punishment": "Chug a Beer", "status": "done", "date": "2026-11-26", "count": 1},
+{"manager": "cooper3330", "week": 6, "punishment": "Chug a Beer", "status": "done", "date": "2026-11-26", "count": 1},
+
+
+
     {
       "manager": "TableDivers",
       "week": 1,
