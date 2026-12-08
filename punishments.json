@@ -2,6 +2,14 @@
   "rule": "Every zero, negative, or empty slot is one punishment. Serve it or it carries.",
 
   "log": [
+    {
+      "manager": "TableDivers",
+      "week": 8,
+      "punishment": "Shot",
+      "status": "done",
+      "date": "2026-12-08",
+      "count": 3
+    },
 {"manager": "cooper3330", "week": 7, "punishment": "Chug a Beer", "status": "done", "date": "2026-12-01", "count": 1, "note": "F the 49ers"},
 
 {"manager": "contijoh", "week": 7, "punishment": "Shot", "status": "done", "date": "2026-12-01", "count": 1, "note": "Go Browns"},
@@ -27,7 +35,7 @@
   "status": "done",
   "date": "",
   "count": 1
-}, {
+    }, {
   "manager": "TableDivers",
   "week": 9,
   "punishment": "Shot",
@@ -62,3 +70,68 @@
     "logged punishment will not silently vanish again."
   ]
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
