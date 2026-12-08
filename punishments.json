@@ -4,6 +4,14 @@
   "log": [
     {
       "manager": "TableDivers",
+      "week": 6,
+      "punishment": "Sake shots",
+      "status": "done",
+      "date": "2026-12-08",
+      "count": 1
+    },
+    {
+      "manager": "TableDivers",
       "week": 8,
       "punishment": "Shot",
       "status": "done",
